@@ -2330,13 +2330,13 @@
     {
       "id": "item-produceboostreward_limitovermaterial-1",
       "name": "入手笔记数量UP",
-      "description": "可以在培育开始时使用的让特训道具的获得量提升200%的获得量上升道具",
+      "description": "可以在培育开始时使用的让特训道具的获得量上升200%的获得量上升道具",
       "acquisitionRouteDescription": "AP兑换所等方式"
     },
     {
       "id": "item-produceboostreward_support_card_enhance_point-1",
       "name": "入手支援强化PtUP",
-      "description": "可以在培育开始时使用的让支援强化Pt的获得量提升200%的获得量上升道具",
+      "description": "可以在培育开始时使用的让支援强化Pt的获得量上升200%的获得量上升道具",
       "acquisitionRouteDescription": "AP兑换所等方式"
     },
     {
