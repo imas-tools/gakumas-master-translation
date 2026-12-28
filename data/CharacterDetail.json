@@ -170,6 +170,12 @@
       "content": "书道、历史（日本史）、读书"
     },
     {
+      "characterId": "atbm",
+      "type": "CharacterDetailType_Introduction",
+      "order": 15,
+      "content": "初星学园的学生会副会长，实力位居学园第二。\n自尊心强，对己对人都很严格，但很会照顾人。\n公开宣称自己是「启明星」十王星南的对手。"
+    },
+    {
       "characterId": "fktn",
       "type": "CharacterDetailType_Grade",
       "order": 1,
